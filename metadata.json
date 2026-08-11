@@ -1,0 +1,6 @@
+{
+  "name": "SEVENTEEN 2028 Reunion & Fan Portal",
+  "description": "Interactive SEVENTEEN K-pop fan portal featuring 13 member profiles, unit breakdown, media gallery, discography, fan messages, and live 2028 reunion countdown timer with GSAP smooth animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
